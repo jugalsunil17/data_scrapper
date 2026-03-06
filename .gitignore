@@ -2,9 +2,11 @@
 .env
 *.env
 .env.example
+*.json
+config.py
 
 # Sensitive / source data
-docs/
+# docs/ removed to allow tracking
 
 # Pipeline output
 output/
